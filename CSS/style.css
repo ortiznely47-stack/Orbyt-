@@ -1,0 +1,2168 @@
+/* ==================================================
+                    ORBYT
+               STYLE SHEET
+================================================== */
+
+
+/* ==================================================
+                    VARIABLES
+================================================== */
+
+:root {
+
+    --black: #1f1f1f;
+    --dark: #303030;
+
+    --bone: #f7f5f2;
+    --white: #ffffff;
+
+    --sand: #e6ddd0;
+    --stone: #b9b6b0;
+
+    --light-gray: #ece9e4;
+    --border: #ddd9d2;
+
+    --muted: #6f6f6f;
+
+    --radius: 14px;
+
+    --shadow:
+        0 14px 35px rgba(31, 31, 31, 0.08);
+
+}
+
+
+/* ==================================================
+                    RESET
+================================================== */
+
+* {
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    background-color: var(--bone);
+
+    color: var(--black);
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    line-height: 1.6;
+
+}
+
+
+/* ==================================================
+                    GENERAL
+================================================== */
+
+img {
+
+    display: block;
+
+    max-width: 100%;
+
+    height: auto;
+
+}
+
+
+a {
+
+    color: inherit;
+
+    text-decoration: none;
+
+}
+
+
+button {
+
+    font-family: inherit;
+
+}
+
+
+section {
+
+    scroll-margin-top: 100px;
+
+}
+
+
+h1,
+h2,
+h3 {
+
+    color: var(--black);
+
+}
+
+
+h2 {
+
+    margin-bottom: 20px;
+
+    font-size:
+        clamp(2rem, 4vw, 3rem);
+
+    line-height: 1.15;
+
+    font-weight: 400;
+
+}
+
+
+h3 {
+
+    font-weight: 400;
+
+}
+
+
+/* ==================================================
+                    HEADER
+================================================== */
+
+header {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    padding: 24px 5%;
+
+    background-color:
+        rgba(247, 245, 242, 0.96);
+
+    border-bottom:
+        1px solid
+        rgba(185, 182, 176, 0.7);
+
+    backdrop-filter: blur(10px);
+
+}
+
+
+.logo-container {
+
+    width: min(1200px, 100%);
+
+    margin: 0 auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+}
+
+
+.marca {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+}
+
+
+.logo {
+
+    width: 52px;
+
+}
+
+
+.marca h1 {
+
+    font-size: 1.65rem;
+
+    letter-spacing: 7px;
+
+    font-weight: 600;
+
+}
+
+
+/* ==================================================
+                    NAVIGATION
+================================================== */
+
+nav {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 10px 24px;
+
+}
+
+
+nav a {
+
+    position: relative;
+
+    padding: 7px 0;
+
+    font-size: .92rem;
+
+    letter-spacing: .5px;
+
+}
+
+
+nav a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: 0;
+
+    width: 0;
+
+    height: 1px;
+
+    background-color:
+        var(--black);
+
+    transition:
+        width .3s ease;
+
+}
+
+
+nav a:hover::after {
+
+    width: 100%;
+
+}
+
+
+/* ==================================================
+                ELEMENTOS COMPARTIDOS
+================================================== */
+
+.encabezado-seccion {
+
+    max-width: 720px;
+
+    margin-bottom: 42px;
+
+}
+
+
+.etiqueta {
+
+    margin-bottom: 12px;
+
+    color: var(--muted);
+
+    font-size: .78rem;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+}
+
+
+.btn-principal,
+.btn-secundario {
+
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    border:
+        1px solid
+        var(--black);
+
+    border-radius: 999px;
+
+    transition:
+        transform .25s ease,
+        background-color .25s ease,
+        color .25s ease;
+
+}
+
+
+.btn-principal {
+
+    background-color:
+        var(--black);
+
+    color:
+        var(--white);
+
+}
+
+
+.btn-secundario {
+
+    background-color:
+        transparent;
+
+    color:
+        var(--black);
+
+}
+
+
+.btn-principal:hover,
+.btn-secundario:hover {
+
+    transform:
+        translateY(-3px);
+
+}
+
+
+.btn-principal:hover {
+
+    background-color:
+        #404040;
+
+}
+
+
+.btn-secundario:hover {
+
+    background-color:
+        var(--black);
+
+    color:
+        var(--white);
+
+}
+
+
+/* ==================================================
+                      HERO
+================================================== */
+
+#hero {
+
+    width: min(1000px, 90%);
+
+    min-height: 72vh;
+
+    margin: 0 auto;
+
+    padding:
+        120px 30px
+        100px;
+
+    text-align: center;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+#hero h2 {
+
+    max-width: 800px;
+
+    font-size:
+        clamp(
+            2.6rem,
+            6vw,
+            5.2rem
+        );
+
+}
+
+
+#hero > p:not(.etiqueta) {
+
+    max-width: 820px;
+
+    margin-bottom: 34px;
+
+    font-size: 1.08rem;
+
+    color: #3f3f3f;
+
+}
+
+
+/* ==================================================
+                    BENEFICIOS
+================================================== */
+
+#beneficios {
+
+    width: min(90%, 1100px);
+
+    margin: 0 auto;
+
+    padding:
+        95px 0;
+
+}
+
+
+.lista-beneficios {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+    gap: 18px;
+
+    list-style: none;
+
+}
+
+
+.lista-beneficios li {
+
+    min-height: 130px;
+
+    padding: 26px;
+
+    border:
+        1px solid
+        var(--stone);
+
+    border-radius:
+        var(--radius);
+
+    background-color:
+        rgba(255,255,255,.38);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        background-color .25s ease;
+
+}
+
+
+.lista-beneficios li:hover {
+
+    transform:
+        translateY(-5px);
+
+    background-color:
+        var(--white);
+
+    box-shadow:
+        var(--shadow);
+
+}
+
+
+.lista-beneficios strong {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 1.08rem;
+
+}
+
+
+/* ==================================================
+                    PRODUCTOS
+================================================== */
+
+#productos {
+
+    width: min(90%, 1100px);
+
+    margin: 0 auto;
+
+    padding:
+        95px 0;
+
+    text-align: center;
+
+}
+
+
+#productos .encabezado-seccion {
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+}
+
+
+.productos-intro {
+
+    max-width: 600px;
+
+    margin:
+        0 auto 60px;
+
+    color: var(--muted);
+
+}
+
+
+.productos-grid {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: stretch;
+
+    flex-wrap: wrap;
+
+    gap: 30px;
+
+}
+
+
+.producto-card {
+
+    width: 300px;
+
+    overflow: hidden;
+
+    background:
+        var(--white);
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:
+        var(--radius);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+
+}
+
+
+.producto-card:hover {
+
+    transform:
+        translateY(-6px);
+
+    box-shadow:
+        var(--shadow);
+
+}
+
+
+.producto-imagen {
+
+    width: 100%;
+
+    height: 280px;
+
+    overflow: hidden;
+
+    background:
+        var(--light-gray);
+
+}
+
+
+.producto-imagen img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition:
+        transform .4s ease;
+
+}
+
+
+.producto-card:hover
+.producto-imagen img {
+
+    transform:
+        scale(1.04);
+
+}
+
+
+.producto-info {
+
+    padding: 30px;
+
+    text-align: left;
+
+}
+
+
+.producto-categoria {
+
+    margin-bottom: 10px;
+
+    color: var(--muted);
+
+    font-size: .7rem;
+
+    letter-spacing: 2px;
+
+}
+
+
+.producto-info h3 {
+
+    margin-bottom: 15px;
+
+    font-size: 1.4rem;
+
+}
+
+
+.producto-info p {
+
+    color: #555;
+
+}
+
+
+.producto-link {
+
+    display: inline-block;
+
+    margin-top: 20px;
+
+    font-size: .9rem;
+
+}
+
+
+.producto-link:hover {
+
+    text-decoration:
+        underline;
+
+}
+
+
+/* ==================================================
+                ORGANIZA TU ESPACIO
+================================================== */
+
+#organiza {
+
+    width: min(90%, 1100px);
+
+    margin:
+        100px auto;
+
+    padding:
+        100px 40px;
+
+    background:
+        #edeae4;
+
+    text-align: center;
+
+}
+
+
+.organiza-contenido {
+
+    max-width: 750px;
+
+    margin: 0 auto;
+
+}
+
+
+.seccion-label {
+
+    margin-bottom: 20px;
+
+    color: #777;
+
+    font-size: .7rem;
+
+    letter-spacing: 3px;
+
+}
+
+
+#organiza h2 {
+
+    font-size: 2.7rem;
+
+}
+
+
+.organiza-intro {
+
+    max-width: 600px;
+
+    margin:
+        0 auto 50px;
+
+    color: #555;
+
+    line-height: 1.8;
+
+}
+
+
+.espacios {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-bottom: 60px;
+
+}
+
+
+.espacio-btn {
+
+    padding:
+        14px 25px;
+
+    border:
+        1px solid
+        var(--stone);
+
+    background:
+        transparent;
+
+    color:
+        var(--black);
+
+    cursor: pointer;
+
+    transition:
+        .3s ease;
+
+}
+
+
+.espacio-btn:hover,
+.espacio-btn.active {
+
+    background:
+        var(--black);
+
+    color:
+        var(--white);
+
+}
+
+
+#resultado-organiza {
+
+    padding:
+        50px 30px;
+
+    background:
+        var(--white);
+
+    border:
+        1px solid
+        var(--border);
+
+}
+
+
+.resultado-label {
+
+    margin-bottom: 15px;
+
+    color: #777;
+
+    font-size: .65rem;
+
+    letter-spacing: 3px;
+
+}
+
+
+#nombre-espacio {
+
+    margin-bottom: 15px;
+
+    font-size: 2rem;
+
+    font-weight: 400;
+
+}
+
+
+#descripcion-espacio {
+
+    max-width: 500px;
+
+    margin: 0 auto;
+
+    color: #555;
+
+}
+
+
+.recomendaciones {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 35px;
+
+}
+
+
+.recomendaciones span {
+
+    padding:
+        10px 18px;
+
+    background:
+        #f8f7f4;
+
+    border:
+        1px solid
+        #d6d2ca;
+
+    font-size: .85rem;
+
+}
+
+
+/* ==================================================
+                CONSTRUYE TU ORBYT
+================================================== */
+
+#constructor {
+
+    width: min(90%, 1100px);
+
+    margin:
+        100px auto;
+
+    padding:
+        100px 40px;
+
+    background:
+        #f2f0ec;
+
+    text-align: center;
+
+}
+
+
+.constructor-contenido {
+
+    max-width: 900px;
+
+    margin: 0 auto;
+
+}
+
+
+.constructor-intro {
+
+    max-width: 600px;
+
+    margin:
+        0 auto 50px;
+
+    color: #555;
+
+    line-height: 1.8;
+
+}
+
+
+/* ==================================================
+                BOTONES DE MÓDULOS
+================================================== */
+
+.modulos-disponibles {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-bottom: 55px;
+
+}
+
+
+.modulo-btn {
+
+    padding:
+        15px 25px;
+
+    border:
+        1px solid
+        var(--black);
+
+    background:
+        var(--white);
+
+    color:
+        var(--black);
+
+    cursor: pointer;
+
+    transition:
+        background .3s ease,
+        color .3s ease,
+        transform .3s ease;
+
+}
+
+
+.modulo-btn:hover {
+
+    background:
+        var(--black);
+
+    color:
+        var(--white);
+
+    transform:
+        translateY(-3px);
+
+}
+
+
+/* ==================================================
+                PREVISUALIZACIÓN
+================================================== */
+
+.sistema {
+
+    padding:
+        45px 30px;
+
+    background:
+        var(--white);
+
+    border:
+        1px solid
+        var(--border);
+
+    box-shadow:
+        0 8px 25px
+        rgba(31,31,31,.04);
+
+}
+
+
+.sistema .resultado-label {
+
+    margin-bottom: 25px;
+
+}
+
+
+/* CONTENEDOR DE MÓDULOS */
+
+.sistema-modulos {
+
+    min-height: 240px;
+
+    padding:
+        30px 10px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: stretch;
+
+    flex-wrap: wrap;
+
+    gap: 22px;
+
+}
+
+
+/* ==================================================
+                TARJETA DEL MÓDULO
+================================================== */
+
+.modulo-seleccionado {
+
+    width: 190px;
+
+    overflow: hidden;
+
+    background:
+        var(--bone);
+
+    border:
+        1px solid
+        #d8d4cd;
+
+    border-radius:
+        10px;
+
+    box-shadow:
+        0 6px 18px
+        rgba(31,31,31,.05);
+
+    animation:
+        aparecer .35s ease;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+
+}
+
+
+.modulo-seleccionado:hover {
+
+    transform:
+        translateY(-6px);
+
+    box-shadow:
+        0 14px 28px
+        rgba(31,31,31,.10);
+
+}
+
+
+/* ==================================================
+                IMAGEN DEL MÓDULO
+================================================== */
+
+.modulo-imagen {
+
+    width: 100%;
+
+    height: 155px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    overflow: hidden;
+
+    background:
+        #eeece8;
+
+    border-bottom:
+        1px solid
+        #ddd9d2;
+
+}
+
+
+.modulo-imagen img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition:
+        transform .4s ease;
+
+}
+
+
+.modulo-seleccionado:hover
+.modulo-imagen img {
+
+    transform:
+        scale(1.05);
+
+}
+
+
+/* ==================================================
+                INFORMACIÓN DEL MÓDULO
+================================================== */
+
+.modulo-nombre {
+
+    margin-top: 0;
+
+    padding:
+        15px 12px 5px;
+
+    font-size: .95rem;
+
+    font-weight: 600;
+
+}
+
+
+.modulo-descripcion {
+
+    display: block;
+
+    padding:
+        0 12px 17px;
+
+    color:
+        var(--muted);
+
+    font-size: .72rem;
+
+    line-height: 1.4;
+
+}
+
+
+/* ==================================================
+                SISTEMA VACÍO
+================================================== */
+
+.sistema-vacio {
+
+    align-self: center;
+
+    width: 100%;
+
+    color:
+        #888;
+
+    font-size: .9rem;
+
+}
+
+
+/* ==================================================
+                    CONTADOR
+================================================== */
+
+.contador {
+
+    margin-top: 25px;
+
+    color:
+        var(--muted);
+
+    font-size: .9rem;
+
+}
+
+
+#contador-modulos {
+
+    color:
+        var(--black);
+
+    font-weight:
+        bold;
+
+}
+
+
+/* ==================================================
+                    REINICIAR
+================================================== */
+
+.reiniciar-btn {
+
+    margin-top: 22px;
+
+    padding:
+        10px 20px;
+
+    border: none;
+
+    background:
+        transparent;
+
+    color:
+        #666;
+
+    text-decoration:
+        underline;
+
+    cursor:
+        pointer;
+
+    transition:
+        color .25s ease;
+
+}
+
+
+.reiniciar-btn:hover {
+
+    color:
+        var(--black);
+
+}
+
+
+/* ==================================================
+                    ANIMACIÓN
+================================================== */
+
+@keyframes aparecer {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(12px)
+            scale(.97);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+/* ==================================================
+                    GALERÍA
+================================================== */
+
+#galeria {
+
+    width: min(90%, 1100px);
+
+    margin: 0 auto;
+
+    padding:
+        95px 0;
+
+}
+
+
+#galeria
+.encabezado-seccion {
+
+    max-width: 720px;
+
+}
+
+
+.coleccion-galeria {
+
+    margin-bottom: 70px;
+
+}
+
+
+.coleccion-galeria h3 {
+
+    margin-bottom: 24px;
+
+    font-size: 1.35rem;
+
+}
+
+
+.galeria-grid {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 22px;
+
+}
+
+
+.galeria-grid figure {
+
+    flex:
+        1 1 270px;
+
+    overflow: hidden;
+
+    background:
+        var(--white);
+
+    border:
+        1px solid
+        rgba(185,182,176,.8);
+
+    border-radius:
+        var(--radius);
+
+    box-shadow:
+        0 8px 22px
+        rgba(31,31,31,.05);
+
+}
+
+
+.galeria-grid img {
+
+    width: 100%;
+
+    aspect-ratio: 4 / 3;
+
+    object-fit: cover;
+
+    transition:
+        transform .45s ease;
+
+}
+
+
+.galeria-grid figure:hover img {
+
+    transform:
+        scale(1.04);
+
+}
+
+
+figcaption {
+
+    padding:
+        16px 18px;
+
+    color:
+        var(--muted);
+
+    font-size: .9rem;
+
+}
+
+
+/* ==================================================
+                    ANIMACIÓN ORBYT
+================================================== */
+
+#animacion {
+
+    width: min(90%, 1100px);
+
+    margin:
+        20px auto 0;
+
+    padding:
+        80px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 60px;
+
+    background:
+        var(--white);
+
+    border-radius:
+        24px;
+
+    box-shadow:
+        var(--shadow);
+
+}
+
+
+#animacion > div {
+
+    max-width: 480px;
+
+}
+
+
+.gif-orbyt {
+
+    width:
+        min(100%, 430px);
+
+}
+
+
+/* ==================================================
+                    FILOSOFÍA
+================================================== */
+
+#filosofia {
+
+    padding:
+        120px 30px;
+
+    text-align:
+        center;
+
+}
+
+
+#filosofia blockquote {
+
+    max-width:
+        900px;
+
+    margin:
+        0 auto;
+
+    font-size:
+        clamp(
+            1.9rem,
+            4vw,
+            3.6rem
+        );
+
+    line-height:
+        1.25;
+
+    font-weight:
+        400;
+
+}
+
+
+/* ==================================================
+                    DATOS
+================================================== */
+
+#datos {
+
+    width:
+        min(90%, 1000px);
+
+    margin:
+        0 auto;
+
+    padding:
+        0 0 100px;
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    gap:
+        18px;
+
+}
+
+
+.dato {
+
+    flex:
+        1;
+
+    min-width:
+        190px;
+
+    padding:
+        34px 24px;
+
+    border-top:
+        1px solid
+        var(--stone);
+
+    border-bottom:
+        1px solid
+        var(--stone);
+
+    text-align:
+        center;
+
+}
+
+
+.dato strong {
+
+    display:
+        block;
+
+    margin-bottom:
+        8px;
+
+    font-size:
+        2.5rem;
+
+    font-weight:
+        500;
+
+}
+
+
+.dato span {
+
+    color:
+        var(--muted);
+
+}
+
+
+/* ==================================================
+                SOBRE NOSOTROS
+================================================== */
+
+#nosotros {
+
+    width:
+        min(90%, 900px);
+
+    margin:
+        0 auto;
+
+    padding:
+        95px 0;
+
+}
+
+
+#nosotros p {
+
+    margin-bottom:
+        22px;
+
+    font-size:
+        1.08rem;
+
+}
+
+
+/* ==================================================
+                    CONTACTO
+================================================== */
+
+#contacto {
+
+    width:
+        min(90%, 900px);
+
+    margin:
+        0 auto 80px;
+
+    padding:
+        80px 40px;
+
+    background:
+        var(--sand);
+
+    border-radius:
+        24px;
+
+    text-align:
+        center;
+
+}
+
+
+.acciones-contacto {
+
+    margin-top:
+        30px;
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    flex-wrap:
+        wrap;
+
+    gap:
+        14px;
+
+}
+
+
+/* ==================================================
+                    VOLVER ARRIBA
+================================================== */
+
+.back-top {
+
+    display:
+        block;
+
+    width:
+        fit-content;
+
+    margin:
+        0 auto 70px;
+
+    padding:
+        10px 18px;
+
+    color:
+        var(--muted);
+
+    border-bottom:
+        1px solid
+        transparent;
+
+    transition:
+        color .25s ease,
+        border-color .25s ease;
+
+}
+
+
+.back-top:hover {
+
+    color:
+        var(--black);
+
+    border-color:
+        var(--black);
+
+}
+
+
+/* ==================================================
+                    FOOTER
+================================================== */
+
+footer {
+
+    padding:
+        50px 5%;
+
+    border-top:
+        1px solid
+        var(--stone);
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    gap:
+        30px;
+
+}
+
+
+.footer-marca {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        15px;
+
+}
+
+
+.logo-footer {
+
+    width:
+        44px;
+
+}
+
+
+.footer-marca h3 {
+
+    letter-spacing:
+        4px;
+
+}
+
+
+footer > p {
+
+    color:
+        var(--muted);
+
+    font-size:
+        .88rem;
+
+}
+
+
+/* ==================================================
+                    RESPONSIVE
+                  TABLET
+================================================== */
+
+@media (max-width: 900px) {
+
+
+    header {
+
+        position:
+            static;
+
+    }
+
+
+    .logo-container {
+
+        flex-direction:
+            column;
+
+        gap:
+            20px;
+
+    }
+
+
+    nav {
+
+        justify-content:
+            center;
+
+    }
+
+
+    #animacion {
+
+        padding:
+            55px 35px;
+
+        flex-direction:
+            column;
+
+        text-align:
+            center;
+
+    }
+
+
+    #animacion > div {
+
+        max-width:
+            650px;
+
+    }
+
+
+    .modulo-seleccionado {
+
+        width:
+            180px;
+
+    }
+
+}
+
+
+/* ==================================================
+                    RESPONSIVE
+                    TABLET PEQUEÑA
+================================================== */
+
+@media (max-width: 700px) {
+
+
+    #hero {
+
+        min-height:
+            auto;
+
+        padding:
+            90px 22px
+            70px;
+
+    }
+
+
+    .lista-beneficios {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    #beneficios,
+    #productos,
+    #galeria {
+
+        width:
+            min(92%, 1100px);
+
+        padding:
+            70px 0;
+
+    }
+
+
+    #datos {
+
+        flex-direction:
+            column;
+
+    }
+
+
+    #contacto {
+
+        padding:
+            60px 24px;
+
+    }
+
+
+    footer {
+
+        flex-direction:
+            column;
+
+        text-align:
+            center;
+
+    }
+
+
+    .productos-grid {
+
+        flex-direction:
+            column;
+
+        align-items:
+            center;
+
+    }
+
+
+    .producto-card {
+
+        width:
+            100%;
+
+        max-width:
+            350px;
+
+    }
+
+
+    .galeria-grid {
+
+        flex-direction:
+            column;
+
+    }
+
+
+    .galeria-grid figure {
+
+        width:
+            100%;
+
+    }
+
+
+    #animacion {
+
+        width:
+            92%;
+
+    }
+
+
+    #constructor {
+
+        width:
+            92%;
+
+        padding:
+            70px 20px;
+
+        margin:
+            70px auto;
+
+    }
+
+
+    .modulos-disponibles {
+
+        flex-direction:
+            column;
+
+        align-items:
+            stretch;
+
+    }
+
+
+    .modulo-btn {
+
+        width:
+            100%;
+
+    }
+
+
+    .sistema {
+
+        padding:
+            40px 15px;
+
+    }
+
+
+    .sistema-modulos {
+
+        gap:
+            18px;
+
+    }
+
+
+    .modulo-seleccionado {
+
+        width:
+            min(100%, 260px);
+
+    }
+
+
+    .modulo-imagen {
+
+        height:
+            190px;
+
+    }
+
+
+    #organiza {
+
+        width:
+            92%;
+
+        padding:
+            60px 20px;
+
+        margin:
+            70px auto;
+
+    }
+
+
+    .espacios {
+
+        flex-direction:
+            column;
+
+        align-items:
+            stretch;
+
+    }
+
+
+    .espacio-btn {
+
+        width:
+            100%;
+
+    }
+
+
+    #resultado-organiza {
+
+        padding:
+            40px 20px;
+
+    }
+
+}
+
+
+/* ==================================================
+                    RESPONSIVE
+                      MÓVIL
+================================================== */
+
+@media (max-width: 460px) {
+
+
+    header {
+
+        padding:
+            25px 20px;
+
+    }
+
+
+    .marca {
+
+        flex-direction:
+            column;
+
+        gap:
+            8px;
+
+    }
+
+
+    .logo {
+
+        width:
+            48px;
+
+    }
+
+
+    .marca h1 {
+
+        font-size:
+            1.45rem;
+
+        letter-spacing:
+            5px;
+
+    }
+
+
+    nav {
+
+        flex-direction:
+            column;
+
+        align-items:
+            center;
+
+        gap:
+            8px;
+
+    }
+
+
+    #hero h2 {
+
+        font-size:
+            2.2rem;
+
+    }
+
+
+    .btn-principal,
+    .btn-secundario {
+
+        width:
+            100%;
+
+        text-align:
+            center;
+
+    }
+
+
+    #productos h2,
+    #organiza h2,
+    #constructor h2 {
+
+        font-size:
+            2rem;
+
+    }
+
+
+    .modulo-seleccionado {
+
+        width:
+            100%;
+
+        max-width:
+            280px;
+
+    }
+
+
+    .modulo-imagen {
+
+        height:
+            200px;
+
+    }
+
+
+    #filosofia {
+
+        padding:
+            80px 20px;
+
+    }
+
+
+    #filosofia blockquote {
+
+        font-size:
+            1.8rem;
+
+    }
+
+}
